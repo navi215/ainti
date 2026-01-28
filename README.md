@@ -1,1 +1,3 @@
 # ainti
+
+blockchain mode
